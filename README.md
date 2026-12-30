@@ -1,8 +1,8 @@
-# hovij
+# fagej
 
-Need explain sort for SQL statements without pulling in a framework? hovij does that one job in plain Python.
+fagej, the votodil release, is a compact sql utility for explain sort, written in Python.
 
-hovij: compact sql utility for explain sort (python)
+fagej: compact sql utility for explain sort (python)
 
 
 ## Links
@@ -20,7 +20,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m hovij input.sql
+python -m fagej input.sql
 ```
 
 Or from code:
@@ -81,11 +81,11 @@ Keywords are case-insensitive but identifiers may not be. Identifier quoting dif
 ## Example report
 
 ```
-hovij: statement 1: ok - keywords are case-insensitive but identifiers may not be
-hovij: statement 2: fix - identifier quoting differs between dialects (double quotes, 
-hovij: statement 3: fix - string literals may contain semicolons
-hovij: statement 4: ok - a trailing semicolon is optional in some clients and require
-hovij: statement 5: ok - comments can hide parts of a statement from naive splitters
+fagej: statement 1: ok - keywords are case-insensitive but identifiers may not be
+fagej: statement 2: fix - identifier quoting differs between dialects (double quotes, 
+fagej: statement 3: fix - string literals may contain semicolons
+fagej: statement 4: ok - a trailing semicolon is optional in some clients and require
+fagej: statement 5: ok - comments can hide parts of a statement from naive splitters
 ```
 
 ## Testing
